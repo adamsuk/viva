@@ -6,8 +6,8 @@ stricter one wins.
 
 ## What this repo is
 
-- A research site on AI in code review (the guide, the walk through eight
-  stations, the evidence) published to GitHub Pages.
+- A research site on AI in code review (the guide to the eight stations,
+  the evidence) published to GitHub Pages.
 - The personal-map MVP: a local-first page that reads the log written by the
   [viva skills](https://github.com/adamsuk/viva-skills) and shows a private
   picture of solid and thin areas. See `docs/mvp-platform.md`.

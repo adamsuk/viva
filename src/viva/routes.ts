@@ -1,6 +1,6 @@
 // Hash routes. Views plus anchors for sections inside the guide.
 
-export type View = "home" | "walk" | "guide" | "map" | "skills";
+export type View = "home" | "guide" | "map" | "skills";
 export type Anchor = "parts" | "evidence" | "prior-art" | "variations" | "audit" | null;
 
 export interface Route {
@@ -11,8 +11,6 @@ export interface Route {
 export function routeFromHash(hash: string): Route {
   const key = hash.replace(/^#\/?/, "").toLowerCase();
   switch (key) {
-    case "walk":
-      return { view: "walk", anchor: null };
     case "guide":
       return { view: "guide", anchor: null };
     case "map":

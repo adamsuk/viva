@@ -117,8 +117,7 @@ export function Home() {
         <p className="mt-3 max-w-3xl text-sm text-muted">
           The evidence behind each claim is in{" "}
           <TextLink onClick={() => setView("guide", "evidence")}>the guide</TextLink>, labelled by
-          strength. To see where a question fits in review, open the{" "}
-          <TextLink onClick={() => setView("walk")}>worked example</TextLink>: {HOMEPAGE.walk} Or{" "}
+          strength. You can also{" "}
           <TextLink onClick={() => setView("guide", "audit")}>audit your team</TextLink>.
         </p>
       </section>

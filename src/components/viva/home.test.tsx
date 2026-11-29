@@ -47,33 +47,14 @@ describe("home", () => {
     }
   });
 
-  it("does not sell the walk: no Walk the PR control, no eight stations in the header", () => {
-    render();
-    expect(controls().filter((c) => /walk the pr/i.test(c))).toEqual([]);
-    expect(container.querySelector("header")?.textContent).not.toMatch(/eight stations/i);
-  });
-
-  it("has no Start over or PR #212 progress strip on home", () => {
-    render();
-    const header = container.querySelector("header")?.textContent ?? "";
-    expect(header).not.toContain("Start over");
-    expect(header).not.toContain("PR #212");
-  });
-
-  it("puts the worked example after the skills tabs, not first after Home", () => {
-    render();
-    const tabs = Array.from(container.querySelectorAll("nav button")).map((b) => b.textContent);
-    expect(tabs[0]).toBe("Home");
-    expect(tabs[1]).not.toMatch(/walk|worked/i);
-    expect(tabs).toContain("Worked example");
-  });
-
-  it("keeps #walk as the worked example with setup, rail and Start over", () => {
+  it("has no worked example: four tabs, and an old #walk link lands on home", () => {
     window.location.hash = "#walk";
     render();
-    const text = container.textContent ?? "";
-    expect(text).toContain("Set up the walk");
-    expect(text).toContain("PR #212");
-    expect(controls()).toContain("Start over");
+    const tabs = Array.from(container.querySelectorAll("nav button")).map((b) => b.textContent);
+    expect(tabs).toEqual(["Home", "Skills", "Personal map", "The guide"]);
+    expect(container.querySelector("h2")?.textContent).toBe(HOMEPAGE.headline);
+    expect(container.querySelector('nav[aria-label="Stations"]')).toBeNull();
+    expect(container.querySelector("header")?.textContent).not.toContain("PR #212");
+    expect(controls()).not.toContain("Start over");
   });
 });
