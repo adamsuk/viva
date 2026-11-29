@@ -174,7 +174,7 @@ export function buildLlmsTxt(changelog: string): string {
 ## Optional
 
 - [Changelog](${REPO_URL}/blob/main/CHANGELOG.md): What changed and why, by date
-- [Site](${SITE_URL}): The walkable page for people
+- [Site](${SITE_URL}): The page for people
 `;
 }
 

@@ -25,11 +25,9 @@ Details: [docs/mvp-platform.md](docs/mvp-platform.md).
 | [docs/prior-art.md](docs/prior-art.md) | Tools that already exist, and the gaps they leave |
 | [docs/mvp-platform.md](docs/mvp-platform.md) | Personal map MVP: scope, log contract, what is deferred |
 | [EXPERIMENTS.md](EXPERIMENTS.md) | Open questions and the log of tests to run |
-| [src/viva/model.ts](src/viva/model.ts) | The source for all of the above: stations, the PR, sources, claims, recommendations, tools, the setup options and the factory notes |
-| [src/viva/store.ts](src/viva/store.ts) | How the PR advances, and what gets sent back |
+| [src/viva/model.ts](src/viva/model.ts) | The source for all of the above: stations, sources, claims, recommendations, tools, the setup options and the factory notes |
 | [src/viva/self-audit.ts](src/viva/self-audit.ts) | Audit your team: the questions, their covered, partial and gap rules, and the scoring |
 | [src/viva/machine.ts](src/viva/machine.ts) | guide.json, llms.txt and llms-full.txt, and the read-only audit prompt |
-| [src/components/viva/stage.tsx](src/components/viva/stage.tsx) | What you do at each station |
 | [src/components/viva/guide.tsx](src/components/viva/guide.tsx) | The guide: stages, the loop table, recommendations, evidence, prior art |
 | [src/components/viva/personal-map.tsx](src/components/viva/personal-map.tsx) | Local personal map that reads the skill log |
 | [src/components/viva/skills.tsx](src/components/viva/skills.tsx) | Skills page with install commands for common agents |
@@ -47,11 +45,9 @@ The docs are generated from the model by `npm run docs`, and a test fails if the
 7. **Map**: Many answers add up to a private picture of solid and thin areas. It belongs to the person.
 8. **Return**: A thin area becomes the next thing to learn: pairing, a change by hand, a short read.
 
-Try forwarding the bot comment that describes a loop that never ends. It does end. That is the point.
-
 ## Without the product idea
 
-The follow-up check (station 5) and the map (station 7) are Viva's own idea, and nothing has tested them yet. Set them at the top of the walk:
+The follow-up check (station 5) and the map (station 7) are Viva's own idea, and nothing has tested them yet. A team can swap them or leave them out:
 
 | Station | Option | Evidence |
 |---|---|---|
@@ -66,7 +62,7 @@ With both set to none, stations 1 to 4 and 8 still hold. Authors write their own
 
 ## Inside a software factory
 
-The walk can run inside a factory as defined by [Line](https://github.com/adamsuk/line): agents build from work orders, and people plan and approve. The PR walks the same eight stations, but the author is an agent. The person who has to defend the change is whoever wrote the work order and whoever approves it.
+The stations also apply inside a factory as defined by [Line](https://github.com/adamsuk/line): agents build from work orders, and people plan and approve. A PR passes the same eight stations, but the author is an agent. The person who has to defend the change is whoever wrote the work order and whoever approves it.
 
 Most of this is reasoning from Line's design and from evidence about AI review in general. Little research looks at understanding inside an agent factory.
 

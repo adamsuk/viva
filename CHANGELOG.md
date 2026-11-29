@@ -4,6 +4,12 @@ All notable changes to Viva are recorded here. The format follows [Keep a Change
 
 Research-driven entries say what changed, why, and which sources back it. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## 2026-11-29
+
+### Removed
+
+- The Worked example tab: the click-through that followed PR #212 through the eight stations, with its setup panel, question rail, progress strip, sent-back notices and Start over. Home no longer links to it, and an old `#walk` link opens Home. The eight stations, their recommendations, the follow-up check and map options, the factory notes, the team audit, `guide.json` and `llms.txt` are unchanged, so the guide still covers what the walk taught, as reading. The walk-only data (the example PR, its diff, the choices at each station and the viva question) is gone from `src/viva/model.ts`, and `src/viva/store.ts` now only tracks the view. Why: the owner asked for the site to drop its click-through parts ([#PR](https://github.com/adamsuk/viva/pull/PR)).
+
 ## 2026-11-27
 
 ### Changed

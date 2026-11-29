@@ -4,7 +4,6 @@ import { hashFor, routeFromHash } from "./routes.ts";
 
 test("views have hash routes", () => {
   assert.deepEqual(routeFromHash(""), { view: "home", anchor: null });
-  assert.deepEqual(routeFromHash("#walk"), { view: "walk", anchor: null });
   assert.deepEqual(routeFromHash("#/guide"), { view: "guide", anchor: null });
   assert.deepEqual(routeFromHash("#map"), { view: "map", anchor: null });
   assert.deepEqual(routeFromHash("#skills"), { view: "skills", anchor: null });
@@ -16,12 +15,13 @@ test("sections in the guide have anchors", () => {
   assert.deepEqual(routeFromHash("#audit"), { view: "guide", anchor: "audit" });
   assert.deepEqual(routeFromHash("#parts"), { view: "home", anchor: "parts" });
   assert.deepEqual(routeFromHash("#nonsense"), { view: "home", anchor: null });
+  // The worked example was removed. Old links land on home.
+  assert.deepEqual(routeFromHash("#walk"), { view: "home", anchor: null });
 });
 
 test("hashes round trip", () => {
   for (const h of [
     "",
-    "#walk",
     "#guide",
     "#map",
     "#skills",

@@ -26,7 +26,6 @@ import {
   StrengthBadge,
   StrengthLegend,
 } from "@/components/viva/recommendations";
-import { StageBadge } from "@/components/viva/stage";
 
 export function Guide() {
   return (
@@ -281,7 +280,7 @@ function Variations() {
       <p className="mt-2 max-w-2xl text-base text-muted">
         The follow-up check and the map are Viva's own idea, and nothing has tested them yet. A team
         can swap them for something else or leave them out. Stations 1 to 4 and 8 stand on their
-        own, and they are the Start stage of this guide. Set this up at the top of the walk.
+        own, and they are the Start stage of this guide.
       </p>
       <div className="mt-4 grid gap-6 lg:grid-cols-2">
         <div>
@@ -333,7 +332,7 @@ function Variations() {
         >
           Line
         </a>
-        , agents build from work orders and people plan and approve. The PR still walks the same
+        , agents build from work orders and people plan and approve. A PR still passes the same
         eight stations, but the author is an agent. The person who has to defend the change is the
         one who wrote the work order and the one who approves it. Most of this is reasoning from
         Line's design and from evidence about AI review in general. Little research looks at
@@ -370,5 +369,13 @@ function Variations() {
         </table>
       </div>
     </section>
+  );
+}
+
+function StageBadge({ stage }: { stage: string }) {
+  return (
+    <span className="border border-ink px-2 py-0.5 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink">
+      {stage === "Start" ? "Start here" : stage}
+    </span>
   );
 }
