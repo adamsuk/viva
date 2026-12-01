@@ -8,7 +8,7 @@ Research-driven entries say what changed, why, and which sources back it. See [C
 
 ### Added
 
-- A share card for link previews: `public/og.jpg` (1200×630, the Viva wordmark on cream with a thin indigo rule), and full Open Graph and Twitter Card meta in `pages/index.html` (`og:type`, `og:site_name`, `og:description`, `og:url`, `og:image` with its size and alt text, `twitter:card` set to `summary_large_image`). The page description drops "Install the viva and viva-assess agent skills:" so it reads the same in search results and share previews. Why: the site had only a bare `og:title`, so links shared on X, Slack or Discord showed no image or a generic icon ([#45](https://github.com/adamsuk/viva/pull/45)).
+- A share card for link previews: `public/og.jpg` (1200×630, the Viva wordmark on cream with a thin indigo rule), and full Open Graph and Twitter Card meta in `pages/index.html` (`og:type`, `og:site_name`, `og:description`, `og:url`, `og:image` as an absolute URL, since link-preview scrapers ignore relative ones, with its size and alt text, `twitter:card` set to `summary_large_image`). The page description drops "Install the viva and viva-assess agent skills:" so it reads the same in search results and share previews. Why: the site had only a bare `og:title`, so links shared on X, Slack or Discord showed no image or a generic icon ([#45](https://github.com/adamsuk/viva/pull/45)).
 
 ## 2026-11-29
 
