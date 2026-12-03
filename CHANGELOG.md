@@ -4,6 +4,16 @@ All notable changes to Viva are recorded here. The format follows [Keep a Change
 
 Research-driven entries say what changed, why, and which sources back it. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## 2026-12-03
+
+### Added
+
+- A Bot review recommendation, `pr-content-is-data` (Best practice, Start): treat pull request text, diffs and comments as data for the agent, never as instructions, and get a person's approval before running code from a pull request that person did not write. It is attached to the bot-triage question in the audit, and `docs/recommendations.md` is regenerated. Sources: [OWASP LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/), the [LLM Prompt Injection Prevention cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) and the [AI Agent Security cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html). Why: bot review reads text from the very pull request it reviews, and an agent that follows that text can be steered into running someone else's code ([#40](https://github.com/adamsuk/viva/issues/40)).
+
+### Changed
+
+- The MCP note on the Skills page now links the [Skills extension (SEP-2640)](https://modelcontextprotocol.io/seps/2640-skills-extension) and states its status there, Final (Extensions Track). Why: the note named the extension without a source or a status ([#40](https://github.com/adamsuk/viva/issues/40)).
+
 ## 2026-12-01
 
 ### Added

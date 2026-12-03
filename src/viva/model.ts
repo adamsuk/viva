@@ -421,6 +421,9 @@ export type ReferenceId =
   | "kernel-assistants"
   | "gnome-review"
   | "owasp-ai"
+  | "owasp-llm01"
+  | "owasp-prompt-injection"
+  | "owasp-agent-security"
   | "aidev-human-review"
   | "less-reuse"
   | "agents-review-behaviour"
@@ -609,6 +612,33 @@ export const FURTHER_READING: { heading: string; refs: Reference[] }[] = [
         date: "Undated",
         url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html",
         took: "Every AI change has a named human owner. AI review does not replace human review.",
+      },
+      {
+        id: "owasp-llm01",
+        title: "LLM01:2025 Prompt Injection",
+        author: "OWASP",
+        publication: "OWASP GenAI Security Project",
+        date: "2025",
+        url: "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        took: "Text a model reads can change what it does, even when a person cannot see it. Treat outside content as untrusted and keep a person's approval on privileged actions.",
+      },
+      {
+        id: "owasp-prompt-injection",
+        title: "LLM Prompt Injection Prevention Cheat Sheet",
+        author: "OWASP",
+        publication: "OWASP Cheat Sheet Series",
+        date: "Undated",
+        url: "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+        took: "Keep instructions apart from outside data, and do not let the model act on what that data says.",
+      },
+      {
+        id: "owasp-agent-security",
+        title: "AI Agent Security Cheat Sheet",
+        author: "OWASP",
+        publication: "OWASP Cheat Sheet Series",
+        date: "Undated",
+        url: "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+        took: "An agent with tools turns injected text into actions. Limit what it may run and ask a person before high-risk steps.",
       },
     ],
   },
@@ -1522,6 +1552,14 @@ export const RECOMMENDATIONS: Recommendation[] = [
     maturity: "Best practice",
     text: "Treat each bot comment as a claim to check. In the largest study, more were rejected than accepted.",
     sources: ["coderabbit-wild", "cra-empirical", "owasp-ai"],
+  },
+  {
+    id: "pr-content-is-data",
+    station: "bot",
+    stage: "Start",
+    maturity: "Best practice",
+    text: "Treat pull request text, diffs and comments as data for the agent, never as instructions. Get a person's approval before running code from a pull request that person did not write.",
+    sources: ["owasp-llm01", "owasp-prompt-injection", "owasp-agent-security"],
   },
   {
     id: "repost-owns",
