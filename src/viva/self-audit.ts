@@ -87,7 +87,7 @@ export const QUESTIONS: AuditQuestion[] = [
     covered: "Yes, and people who forward a bot comment can defend it.",
     partial: "Usually, but bot comments get applied without a check.",
     gap: "Bot comments are applied or reposted as found.",
-    recs: ["bot-comments-are-claims", "repost-owns"],
+    recs: ["bot-comments-are-claims", "pr-content-is-data", "repost-owns"],
   },
   {
     id: "bot-acceptance",
