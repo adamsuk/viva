@@ -8,6 +8,7 @@ import {
   GAPS,
   MATURITY,
   OPEN_GROUND,
+  RECHECK_NOTE,
   OPEN_QUESTIONS,
   RECOMMENDATIONS,
   STATIONS,
@@ -66,7 +67,7 @@ export function priorArtMd(): string {
     .map(([id, g]) => `- \`${id}\`: ${g}`)
     .join("\n");
   const ground = OPEN_GROUND.map((g) => `- ${g}`).join("\n");
-  return `${HEADER}# Prior art\n\nChecked ${TOOLS_CHECKED}. Not an endorsement.\n\n| Tool | What it does | Evidence it works | Recommendations it meets |\n|---|---|---|---|\n${rows}\n\n## Gaps\n\n${gaps}\n\n## Where the open ground is\n\n${ground}\n`;
+  return `${HEADER}# Prior art\n\nChecked ${TOOLS_CHECKED}. Not an endorsement. ${RECHECK_NOTE}\n\n| Tool | What it does | Evidence it works | Recommendations it meets |\n|---|---|---|---|\n${rows}\n\n## Gaps\n\n${gaps}\n\n## Where the open ground is\n\n${ground}\n`;
 }
 
 export function experimentsMd(): string {
