@@ -91,7 +91,14 @@ export function Skills() {
 
       <h3 className="mt-10 font-display text-2xl">MCP</h3>
       <p className="mt-2 max-w-2xl text-sm text-muted">
-        The skills can be served over the Model Context Protocol Skills extension. Point an MCP
+        The skills can be served over the Model Context Protocol{" "}
+        <a
+          href="https://modelcontextprotocol.io/seps/2640-skills-extension"
+          className="text-accent underline"
+        >
+          Skills extension
+        </a>
+        , which that page lists as Final (Extensions Track). Point an MCP
         client at a server that exposes the{" "}
         <a href="https://github.com/adamsuk/viva-skills" className="text-accent underline">
           viva-skills
