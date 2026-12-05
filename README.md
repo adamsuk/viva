@@ -109,7 +109,7 @@ Recommendations carry a second pair of labels, as in [Line](https://github.com/a
 
 ## Where the open ground is
 
-- Quiz gates at merge time are crowded. Five tools were found, and none has published evidence.
+- Quiz gates at merge time are crowded. Eight tools were found, and none has published evidence.
 - Not found: a private, longitudinal map of understanding built from many small checks.
 - Not found: quizzing the people who post AI review comments, rather than PR authors.
 - Not found: any evaluation showing a comprehension gate changes defects, learning, or review quality.
