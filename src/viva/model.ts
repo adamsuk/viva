@@ -1709,6 +1709,10 @@ export function recommendationById(id: string): Recommendation {
 
 export const TOOLS_CHECKED = "30 October 2026";
 
+// A "last looked at" date older than this many days gets a warning from the
+// freshness test (src/viva/source-freshness.test.ts). It warns, never fails.
+export const CHECK_DATE_MAX_AGE_DAYS = 90;
+
 export type Fit = "Full" | "Partial";
 
 export interface Tool {
