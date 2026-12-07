@@ -609,7 +609,7 @@ export const FURTHER_READING: { heading: string; refs: Reference[] }[] = [
         title: "Secure Coding with AI Cheat Sheet",
         author: "OWASP",
         publication: "OWASP Cheat Sheet Series",
-        date: "Undated",
+        date: "Checked 4 December 2026",
         url: "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html",
         took: "Every AI change has a named human owner. AI review does not replace human review.",
       },

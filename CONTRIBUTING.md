@@ -10,6 +10,16 @@ npm run docs
 
 That rewrites `docs/claims.md`, `docs/recommendations.md`, `docs/prior-art.md` and `EXPERIMENTS.md`. A test fails if they drift from the model.
 
+## Refreshing check-dates
+
+When you re-check the material, update the dates in the same PR:
+
+1. `TOOLS_CHECKED` in [src/viva/model.ts](src/viva/model.ts), for the prior-art tools list.
+2. The "Last checked" line in [README.md](README.md).
+3. A source's `date` in `src/viva/model.ts`. Sources without a publication date use `Checked D Month YYYY`, for example `owasp-ai`.
+
+Then run `npm run docs` to regenerate the Markdown docs. Never hand-edit the generated files.
+
 ## Adding evidence
 
 - Every claim carries a strength label (Strong, Moderate, Weak, Opinion, Gap) and at least one dated source.
