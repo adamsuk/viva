@@ -4,11 +4,17 @@ All notable changes to Viva are recorded here. The format follows [Keep a Change
 
 Research-driven entries say what changed, why, and which sources back it. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## 2026-12-06
+## 2026-12-07
 
 ### Added
 
 - A freshness test, `src/viva/source-freshness.test.ts`, that warns when a check-date is older than 90 days (`CHECK_DATE_MAX_AGE_DAYS` in `src/viva/model.ts`). It covers `TOOLS_CHECKED`, the README "Last checked" line and reference dates of the form `Checked D Month YYYY`; publication dates are ignored. It warns only and never fails `npm test`. Why: stale check-dates were easy to miss ([#52](https://github.com/adamsuk/viva/issues/52)).
+
+## 2026-12-06
+
+### Changed
+
+- The OWASP [Secure Coding with AI Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html) source is now dated `Checked 4 December 2026` instead of `Undated`, a test pins it, the Markdown docs are regenerated, and CONTRIBUTING.md explains how to refresh check-dates. Why: it was the one source still marked Undated ([#53](https://github.com/adamsuk/viva/issues/53)).
 
 ## 2026-12-03
 
