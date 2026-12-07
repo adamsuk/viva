@@ -16,6 +16,12 @@ Research-driven entries say what changed, why, and which sources back it. See [C
 
 - The OWASP [Secure Coding with AI Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html) source is now dated `Checked 4 December 2026` instead of `Undated`, a test pins it, the Markdown docs are regenerated, and CONTRIBUTING.md explains how to refresh check-dates. Why: it was the one source still marked Undated ([#53](https://github.com/adamsuk/viva/issues/53)).
 
+## 2026-12-05
+
+### Added
+
+- Three comprehension-gate tools in prior art: [know-code](https://github.com/chtnnh/know-code) (a hard gate on commit, push and PR creation; Viva is practice, not a gate), [Quiz Gate (pasar6987)](https://github.com/pasar6987/quiz-gate) and [pr-quiz (dkamm)](https://github.com/dkamm/pr-quiz). None has published evidence. The crowded-gate count moves from five to eight (the five existing gates plus these three), `TOOLS_CHECKED` moves to 26 November 2026, and `docs/prior-art.md` gains a re-check note naming the searches `quiz gate`, `pr quiz` and `comprehension quiz`. Why: the page said five gates were found, but three comparable tools were missing ([#41](https://github.com/adamsuk/viva/issues/41)).
+
 ## 2026-12-03
 
 ### Added

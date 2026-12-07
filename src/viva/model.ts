@@ -1707,7 +1707,11 @@ export function recommendationById(id: string): Recommendation {
 
 // Prior art: tools that already exist, and what they leave open.
 
-export const TOOLS_CHECKED = "30 October 2026";
+export const TOOLS_CHECKED = "26 November 2026";
+
+/** How to repeat the search behind the prior-art list. */
+export const RECHECK_NOTE =
+  "To re-check, search GitHub and the web for \"quiz gate\", \"pr quiz\" and \"comprehension quiz\". Last re-checked 26 November 2026.";
 
 // A "last looked at" date older than this many days gets a warning from the
 // freshness test (src/viva/source-freshness.test.ts). It warns, never fails.
@@ -1793,6 +1797,39 @@ export const TOOLS: Tool[] = [
     fits: [{ rec: "one-small-question", fit: "Partial", note: "Three questions and a block." }],
   },
   {
+    name: "know-code",
+    url: "https://github.com/chtnnh/know-code",
+    what: "An Agent Skill and CLI that blocks git commit, git push and PR creation until the human passes a quiz about the diff. It is a hard gate; Viva is practice, not a gate.",
+    evidence: "None published.",
+    fits: [
+      {
+        rec: "one-small-question",
+        fit: "Partial",
+        note: "A hard gate, not one question and a conversation.",
+      },
+    ],
+  },
+  {
+    name: "Quiz Gate (pasar6987)",
+    url: "https://github.com/pasar6987/quiz-gate",
+    what: "A bring-your-own-key GitHub merge check. A multiple-choice quiz and a required check.",
+    evidence: "None published.",
+    fits: [
+      {
+        rec: "one-small-question",
+        fit: "Partial",
+        note: "A required merge check, not one question and a conversation.",
+      },
+    ],
+  },
+  {
+    name: "pr-quiz (dkamm)",
+    url: "https://github.com/dkamm/pr-quiz",
+    what: "A GitHub Action that generates a quiz from a PR, for a reviewer's understanding of agent-written code.",
+    evidence: "None published.",
+    fits: [{ rec: "quiz-reviewers", fit: "Partial", note: "It generates that reviewer quiz." }],
+  },
+  {
     name: "Moodle certainty-based marking",
     url: "https://docs.moodle.org/501/en/Using_certainty-based_marking",
     what: "A quiz mode that asks for certainty with each answer and penalises confident wrong answers.",
@@ -1851,7 +1888,7 @@ export function toolsForRecommendation(id: string): { tool: Tool; fit: Fit; note
 // What is still open.
 
 export const OPEN_GROUND = [
-  "Quiz gates at merge time are crowded. Five tools were found, and none has published evidence.",
+  "Quiz gates at merge time are crowded. Eight tools were found, and none has published evidence.",
   "Not found: a private, longitudinal map of understanding built from many small checks.",
   "Not found: quizzing the people who post AI review comments, rather than PR authors.",
   "Not found: any evaluation showing a comprehension gate changes defects, learning, or review quality.",
