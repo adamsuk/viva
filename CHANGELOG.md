@@ -8,6 +8,7 @@ Research-driven entries say what changed, why, and which sources back it. See [C
 
 ### Added
 
+- A weekly link check, `.github/workflows/links.yml` (Mondays, and on demand). It checks the links in `docs/`, `EXPERIMENTS.md` and `README.md` with lychee and, when one is unreachable, opens or comments on a single `factory:triage` issue using the default `GITHUB_TOKEN`. The scan job can only read the repo; only the issue job can write issues. Why: a dead source link was only found by hand ([#51](https://github.com/adamsuk/viva/issues/51)).
 - A freshness test, `src/viva/source-freshness.test.ts`, that warns when a check-date is older than 90 days (`CHECK_DATE_MAX_AGE_DAYS` in `src/viva/model.ts`). It covers `TOOLS_CHECKED`, the README "Last checked" line and reference dates of the form `Checked D Month YYYY`; publication dates are ignored. It warns only and never fails `npm test`. Why: stale check-dates were easy to miss ([#52](https://github.com/adamsuk/viva/issues/52)).
 
 ## 2026-12-06
