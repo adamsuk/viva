@@ -1713,6 +1713,10 @@ export const TOOLS_CHECKED = "26 November 2026";
 export const RECHECK_NOTE =
   "To re-check, search GitHub and the web for \"quiz gate\", \"pr quiz\" and \"comprehension quiz\". Last re-checked 26 November 2026.";
 
+// A "last looked at" date older than this many days gets a warning from the
+// freshness test (src/viva/source-freshness.test.ts). It warns, never fails.
+export const CHECK_DATE_MAX_AGE_DAYS = 90;
+
 export type Fit = "Full" | "Partial";
 
 export interface Tool {
