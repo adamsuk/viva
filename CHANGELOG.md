@@ -4,6 +4,12 @@ All notable changes to Viva are recorded here. The format follows [Keep a Change
 
 Research-driven entries say what changed, why, and which sources back it. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## 2026-12-12
+
+### Changed
+
+- The Post station's `own-description` recommendation and the Skills page "Before you post" card now say that prep v0.2 may optionally suggest Look-here spots from the diff, that the author accepts, edits, or rejects each one, and that a suggestion never overwrites the author's own text. No new source or claim. Docs regenerated. Test file touched: `src/viva/skills-data.test.ts` gained assertions for the new sentence only ([software-factory#678](https://github.com/adamsuk/software-factory/issues/678)).
+
 ## 2026-12-07
 
 ### Added

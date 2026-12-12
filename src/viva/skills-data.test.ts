@@ -45,6 +45,15 @@ test("the Skills page offers the before-you-post step: own description and discl
   assert.match(card.text, /Assisted-by/);
 });
 
+test("the before-you-post card describes optional Look-here suggestions", () => {
+  const viva = SKILLS.find((s) => s.name === "viva")!;
+  const card = viva.features.find((f) => f.name === "Before you post");
+  assert.ok(card);
+  assert.match(card.text, /Look-here/);
+  assert.match(card.text, /accept, edit, or reject/);
+  assert.match(card.text, /never overwrites/);
+});
+
 test("the Skills page offers practice mode for experiment 1", () => {
   const viva = SKILLS.find((s) => s.name === "viva")!;
   const card = viva.features.find((f) => f.name === "Practice mode");

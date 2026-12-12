@@ -40,7 +40,7 @@ export const SKILLS: SkillInfo[] = [
       },
       {
         name: "Before you post",
-        text: "Optionally helps you write the PR description in your own words (why, what, and the decision you’re least sure of) and suggests an Assisted-by trailer from how the change was made. Nothing is posted or committed without you.",
+        text: "Optionally helps you write the PR description in your own words (why, what, and the decision you’re least sure of) and suggests an Assisted-by trailer from how the change was made. Nothing is posted or committed without you.\n\nPrep v0.2 can also suggest Look-here spots taken from the diff. They are optional: you accept, edit, or reject each one, and a suggestion never overwrites text you wrote.",
       },
       {
         name: "Practice mode",
