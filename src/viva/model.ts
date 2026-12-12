@@ -1534,7 +1534,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     station: "post",
     stage: "Start",
     maturity: "Best practice",
-    text: "Write the PR description yourself: why, what, and the decision you are least sure of. Be ready to answer questions about it.",
+    text: "Write the PR description yourself: why, what, and the decision you are least sure of. Be ready to answer questions about it. Prep v0.2 of the viva skill may optionally suggest Look-here spots from the diff; you accept, edit, or reject each one, and a suggestion never replaces text you already wrote.",
     sources: ["llvm-policy", "gnome-review", "explyt-gate"],
   },
   {
