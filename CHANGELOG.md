@@ -6,6 +6,10 @@ Research-driven entries say what changed, why, and which sources back it. See [C
 
 ## 2026-12-13
 
+### Changed
+
+- The Post station recommendation and the Skills page now explain risk-tiered `/viva prep` (viva-skills prep v0.3): with risk tiers on, high-risk changes need at least one Look here and one least-sure decision, low-risk changes can skip Look here, and normal-risk changes keep the default. The risk rules reuse the step-2 tiers. The Markdown docs are regenerated. Why: the guide still described a single prompt set ([#679](https://github.com/adamsuk/software-factory/issues/679)).
+
 ### Fixed
 
 - The weekly link check, `.github/workflows/links.yml`, now finds its open report issue by exact title whatever its labels, instead of filtering on `factory:triage`. Once intake relabelled the issue, the next run missed it and opened a duplicate; it now comments on the existing issue. New issues still get `factory:triage`. Why: duplicate report issues ([#60](https://github.com/adamsuk/viva/issues/60)).
