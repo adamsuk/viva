@@ -4,6 +4,12 @@ All notable changes to Viva are recorded here. The format follows [Keep a Change
 
 Research-driven entries say what changed, why, and which sources back it. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## 2026-12-13
+
+### Fixed
+
+- The weekly link check, `.github/workflows/links.yml`, now finds its open report issue by exact title whatever its labels, instead of filtering on `factory:triage`. Once intake relabelled the issue, the next run missed it and opened a duplicate; it now comments on the existing issue. New issues still get `factory:triage`. Why: duplicate report issues ([#60](https://github.com/adamsuk/viva/issues/60)).
+
 ## 2026-12-12
 
 ### Changed
