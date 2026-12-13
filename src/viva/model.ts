@@ -1534,7 +1534,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     station: "post",
     stage: "Start",
     maturity: "Best practice",
-    text: "Write the PR description yourself: why, what, and the decision you are least sure of. Be ready to answer questions about it.",
+    text: "Write the PR description yourself, in four short sections: Summary (why and what), Key parts (bullets), Decisions (including the one you are least sure of) and Look here (specific spots for the reviewer). Be ready to answer questions about it.",
     sources: ["llvm-policy", "gnome-review", "explyt-gate"],
   },
   {

@@ -10,6 +10,12 @@ Research-driven entries say what changed, why, and which sources back it. See [C
 
 - The weekly link check, `.github/workflows/links.yml`, now finds its open report issue by exact title whatever its labels, instead of filtering on `factory:triage`. Once intake relabelled the issue, the next run missed it and opened a duplicate; it now comments on the existing issue. New issues still get `factory:triage`. Why: duplicate report issues ([#60](https://github.com/adamsuk/viva/issues/60)).
 
+## 2026-12-12
+
+### Changed
+
+- The Post station recommendation and the Skills page now describe the `/viva prep` PR description as four sections: Summary (why and what), Key parts, Decisions (including the one the author is least sure of) and Look here. The Markdown docs are regenerated. Why: viva-skills prep v0.1 (viva 0.7.3) asks for this structure and the guide still described the older three prompts ([#680](https://github.com/adamsuk/software-factory/issues/680)).
+
 ## 2026-12-07
 
 ### Added
