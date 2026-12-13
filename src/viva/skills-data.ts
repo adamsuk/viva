@@ -40,7 +40,7 @@ export const SKILLS: SkillInfo[] = [
       },
       {
         name: "Before you post",
-        text: "Optionally helps you write the PR description in your own words (why, what, and the decision you’re least sure of) and suggests an Assisted-by trailer from how the change was made. Nothing is posted or committed without you.",
+        text: "Say /viva prep to optionally write the PR description in your own words, in four sections: Summary (why and what), Key parts, Decisions (including the one you’re least sure of) and Look here (specific spots for the reviewer). It also suggests an Assisted-by trailer from how the change was made. Nothing is posted or committed without you.",
       },
       {
         name: "Practice mode",
