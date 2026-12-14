@@ -6,6 +6,10 @@ Research-driven entries say what changed, why, and which sources back it. See [C
 
 ## 2026-12-13
 
+### Changed
+
+- The Post station recommendation and the Skills page now explain risk-tiered `/viva prep` (viva-skills prep v0.3): with risk tiers on, high-risk changes need at least one Look here and one least-sure decision, low-risk changes can skip Look here, and normal-risk changes keep the default. The risk rules reuse the step-2 tiers. The Markdown docs are regenerated. Why: the guide still described a single prompt set ([#679](https://github.com/adamsuk/software-factory/issues/679)).
+
 ### Fixed
 
 - The weekly link check, `.github/workflows/links.yml`, now finds its open report issue by exact title whatever its labels, instead of filtering on `factory:triage`. Once intake relabelled the issue, the next run missed it and opened a duplicate; it now comments on the existing issue. New issues still get `factory:triage`. Why: duplicate report issues ([#60](https://github.com/adamsuk/viva/issues/60)).
@@ -15,6 +19,7 @@ Research-driven entries say what changed, why, and which sources back it. See [C
 ### Changed
 
 - The Post station recommendation and the Skills page now describe the `/viva prep` PR description as four sections: Summary (why and what), Key parts, Decisions (including the one the author is least sure of) and Look here. The Markdown docs are regenerated. Why: viva-skills prep v0.1 (viva 0.7.3) asks for this structure and the guide still described the older three prompts ([#680](https://github.com/adamsuk/software-factory/issues/680)).
+- The Post station's `own-description` recommendation and the Skills page "Before you post" card now say that prep v0.2 may optionally suggest Look-here spots from the diff, that the author accepts, edits, or rejects each one, and that a suggestion never overwrites the author's own text. No new source or claim. Docs regenerated. Test file touched: `src/viva/skills-data.test.ts` gained assertions for the new sentence only ([software-factory#678](https://github.com/adamsuk/software-factory/issues/678)).
 
 ## 2026-12-07
 
