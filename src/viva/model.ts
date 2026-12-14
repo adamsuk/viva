@@ -1534,7 +1534,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     station: "post",
     stage: "Start",
     maturity: "Best practice",
-    text: "Write the PR description yourself, in four short sections: Summary (why and what), Key parts (bullets), Decisions (including the one you are least sure of) and Look here (specific spots for the reviewer). Be ready to answer questions about it. Prep v0.2 of the viva skill may optionally suggest Look-here spots from the diff; you accept, edit, or reject each one, and a suggestion never replaces text you already wrote.",
+    text: "Write the PR description yourself, in four short sections: Summary (why and what), Key parts (bullets), Decisions (including the one you are least sure of) and Look here (specific spots for the reviewer). When risk tiers are on, a high-risk change needs at least one Look here and one decision you are least sure of, a low-risk change can skip Look here, and a normal-risk change keeps the default. The risk rules reuse the step-2 tiers. Be ready to answer questions about it. Prep v0.2 of the viva skill may optionally suggest Look-here spots from the diff; you accept, edit, or reject each one, and a suggestion never replaces text you already wrote.",
     sources: ["llvm-policy", "gnome-review", "explyt-gate"],
   },
   {
