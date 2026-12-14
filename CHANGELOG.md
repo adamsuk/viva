@@ -19,6 +19,7 @@ Research-driven entries say what changed, why, and which sources back it. See [C
 ### Changed
 
 - The Post station recommendation and the Skills page now describe the `/viva prep` PR description as four sections: Summary (why and what), Key parts, Decisions (including the one the author is least sure of) and Look here. The Markdown docs are regenerated. Why: viva-skills prep v0.1 (viva 0.7.3) asks for this structure and the guide still described the older three prompts ([#680](https://github.com/adamsuk/software-factory/issues/680)).
+- The Post station's `own-description` recommendation and the Skills page "Before you post" card now say that prep v0.2 may optionally suggest Look-here spots from the diff, that the author accepts, edits, or rejects each one, and that a suggestion never overwrites the author's own text. No new source or claim. Docs regenerated. Test file touched: `src/viva/skills-data.test.ts` gained assertions for the new sentence only ([software-factory#678](https://github.com/adamsuk/software-factory/issues/678)).
 
 ## 2026-12-07
 
